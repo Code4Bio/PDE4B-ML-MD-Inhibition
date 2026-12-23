@@ -4,7 +4,7 @@ Code, curated datasets, and analysis scripts supporting our study on PDE4B small
 
 ## Overview
 - Bioactivity Curation & ML: Curated PDE4B dataset ($n = 1,071$; $\text{IC}_{50} \le 100\text{ nM}$ active vs. $\ge 500\text{ nM}$ inactive) and independent external validation set (ChEMBL-35, $n = 866$), represented with Morgan fingerprints (radius 3, pruned from 2,048 to 2,030 features) and evaluated across SVC, ExtraTrees, XGBoost, and LightGBM.
-- Consensus Virtual Screening: Screening of 249,565 ZINC compounds using consensus voting ($\ge 3/4$ active votes and mean probability $> 0.65$), yielding 1,013 consensus candidates (1,013 advancing after OMEGA filtering/conformer preparation).
+- Consensus Virtual Screening: Screening of 249,565 ZINC compounds using consensus voting ($\ge 3/4$ active votes and mean probability $> 0.65$), yielding 1,013 consensus candidates.
 - Structure-Based & MD Evaluation: AutoDock Vina docking, 1 ns post-docking MD + `gmx_MMPBSA` (`igb = 5`), ADME/toxicity filtering, and three independent 100 ns GROMACS (v2024.3) replica MD simulations with ProLIF interaction profiling for top candidates alongside roflumilast.
 
 ## Repository Structure
